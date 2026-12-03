@@ -27,8 +27,8 @@
     "styled-components": "^6.1.19"
   },
   "devDependencies": {
-    "@types/react": "^19.1.12",
-    "typescript": "^5.9.2"
+    "@types/react": "^19.3.3",
+    "typescript": "^7.0.2"
   },
   "engines": {
     "node": ">=22.23.4"
